@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dirsize"
+version = "0.2.0"
+description = "du-like disk usage summarizer with proportion bars, item counts, and JSON output."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "hina" }]
+keywords = ["cli", "disk-usage", "du", "filesystem", "terminal"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Filesystems",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Hinikaa/dirsize"
+Repository = "https://github.com/Hinikaa/dirsize"
+Issues = "https://github.com/Hinikaa/dirsize/issues"
+
+[project.scripts]
+dirsize = "dirsize:main"
+
+[tool.setuptools]
+py-modules = ["dirsize"]
